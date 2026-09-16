@@ -6,6 +6,7 @@ This wiki covers the parts that don't fit in the [README](https://github.com/lob
 
 ## Pages
 
+- **[Using Tatu](Using-Tatu)** — setup, sync, marking games finished, where each field comes from, where your data lives.
 - **[Architecture](Architecture)** — crate layout, the cartridge/launcher split, where each piece runs.
 - **[Cartridge and Launcher](Cartridge-and-Launcher)** — the removable-drive format, the Godot launcher, DRM handling (Goldberg/GOG/non-Steam), symlinks and Proton runtime bundling.
 - **[Building](Building)** — build the tracker, the Godot launcher, and the AppImage.
